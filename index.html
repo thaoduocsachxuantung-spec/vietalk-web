@@ -123,8 +123,9 @@
 <body>
   <main>
     <section class="card">
-      <span class="badge">Phiên bản v1.1206</span>
+      <span class="badge">Phiên bản v1.2612</span>
       <h1>VieTalk</h1>
+      <p id="statsLine" class="muted">Đang tải thống kê lượt tải APK...</p>
       <p>
         <strong>VieTalk</strong> là trình đọc màn hình mã nguồn mở dành cho Android (phát triển trên nền tảng TalkBack gốc của Google),
         tối ưu tốc độ phản hồi, giao diện tiếng Việt đầy đủ và bổ sung các tiện ích thực tế cho người khiếm thị Việt Nam.
@@ -185,6 +186,22 @@
   <script>
     (function () {
       var REPO_ISSUES_URL = "https://github.com/thaoduocsachxuantung-spec/vietalk-web/issues/new";
+      var statsLine = document.getElementById("statsLine");
+      fetch("https://api.github.com/repos/thaoduocsachxuantung-spec/vietalk-web/releases")
+        .then(function (r) { return r.json(); })
+        .then(function (releases) {
+          if (!Array.isArray(releases)) return;
+          var totalDownloads = 0;
+          releases.forEach(function (rel) {
+            (rel.assets || []).forEach(function (a) {
+              if (a.name && a.name.endsWith(".apk")) totalDownloads += (a.download_count || 0);
+            });
+          });
+          statsLine.textContent = "Tổng lượt tải & cập nhật APK: " + totalDownloads;
+        })
+        .catch(function () {
+          statsLine.textContent = "";
+        });
       var toggleBtn = document.getElementById("toggleFeedbackBtn");
       var section = document.getElementById("feedbackSection");
       var form = document.getElementById("feedbackForm");
