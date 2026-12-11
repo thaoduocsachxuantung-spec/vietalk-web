@@ -196,9 +196,11 @@
       var params = new URLSearchParams(window.location.search);
       var device = params.get("device") || "";
       var version = params.get("version") || "";
+      var androidVersion = params.get("android") || "";
       var uid = params.get("uid") || "";
       var infoParts = [];
       if (device) infoParts.push("Thiết bị: " + device);
+      if (androidVersion) infoParts.push("Android: " + androidVersion);
       if (version) infoParts.push("Phiên bản: " + version);
       if (uid) infoParts.push("Mã máy ẩn danh: " + uid);
       if (infoParts.length > 0) {
