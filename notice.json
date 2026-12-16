@@ -1,7 +1,7 @@
 {
-  "id": "update-build-2396",
+  "id": "update-build-2406",
   "active": true,
-  "title": "VieTalk đã có bản cập nhật mới (build 2396)",
-  "message": "Đã có bản cập nhật VieTalk mới (v1.2612 - build 2396): khôi phục giữ 1 ngón tay chỉnh âm lượng hỗ trợ tiếp cận, tắt lặp đọc chữ cái trên bàn phím (giữ phát âm bờ/cờ), hỗ trợ tải cập nhật nối tiếp tự động khi rớt/yếu mạng và thông báo bấm cài đặt ngay khi tải xong.",
+  "title": "VieTalk đã có bản cập nhật mới (build 2406)",
+  "message": "Đã có bản cập nhật VieTalk mới (v1.2612 - build 2406): thêm nút Nhấn vào Xem thêm trên menu chính khi gặp tin nhắn/bài viết dài (Zalo, Facebook...), thêm hành động Mở ứng dụng trong cử chỉ, hiển thị rõ cử chỉ 2 hành động + Bỏ gắn Macro, sửa lệch mảng Điều hướng cơ bản và nâng cấp Macro TikTok hỗ trợ cả tiếng Anh & tiếng Việt.",
   "url": "https://github.com/thaoduocsachxuantung-spec/vietalk-web/releases/download/dev/VieTalk-v1.2612.apk"
 }
