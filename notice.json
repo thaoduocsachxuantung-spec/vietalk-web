@@ -1,7 +1,7 @@
 {
-  "id": "update-build-2391",
+  "id": "update-build-2396",
   "active": true,
-  "title": "VieTalk đã có bản cập nhật mới (build 2391)",
-  "message": "Đã có bản cập nhật VieTalk mới (v1.2612 - build 2391): khôi phục giữ 1 ngón tay chỉnh âm lượng hỗ trợ tiếp cận, cân bằng âm lượng đọc lại khi nhập giọng nói, tinh gọn giao diện Trợ lý AI, bổ sung macro Phát/Tạm dừng TikTok và đọc nhãn Mục bấm cho phần tử tương tác. Bạn có thể cập nhật trực tiếp trong Cài đặt VieTalk hoặc mở liên kết bên dưới để tải APK.",
+  "title": "VieTalk đã có bản cập nhật mới (build 2396)",
+  "message": "Đã có bản cập nhật VieTalk mới (v1.2612 - build 2396): khôi phục giữ 1 ngón tay chỉnh âm lượng hỗ trợ tiếp cận, tắt lặp đọc chữ cái trên bàn phím (giữ phát âm bờ/cờ), hỗ trợ tải cập nhật nối tiếp tự động khi rớt/yếu mạng và thông báo bấm cài đặt ngay khi tải xong.",
   "url": "https://github.com/thaoduocsachxuantung-spec/vietalk-web/releases/download/dev/VieTalk-v1.2612.apk"
 }
