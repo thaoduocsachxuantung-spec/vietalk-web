@@ -1,8 +1,8 @@
 {
-  "id": "update-build-2595",
+  "id": "update-build-2596",
   "active": true,
   "action": "install",
-  "title": "VieTalk đã có bản cập nhật mới (build 2595)",
-  "message": "Đã có bản cập nhật VieTalk 2.0 (build 2595): cải thiện ghi nhật ký thoát đột ngột và giải phóng mô hình AI cục bộ khi thiếu RAM, sửa nút Khởi động lại khi dịch vụ mất kết nối, sửa rò rỉ pass-through và thêm log lỗi cho macro, tự kiểm tra cập nhật bằng hộp thoại sau khi cài, sửa Dịch cụm từ được nói gần đây nhất, mở bàn phím ngay khi chạm 3 ngón lần 1, tăng độ trễ vuốt góc L (120 ms), và thêm công tắc tắt đọc cập nhật tiến trình cùng bộ lọc đồng hồ đếm từng giây khi xem video/nghe nhạc.",
-  "url": "https://github.com/thaoduocsachxuantung-spec/vietalk-web/releases/download/v2.0-b2595/VieTalk.apk"
+  "title": "VieTalk đã có bản cập nhật mới (build 2596)",
+  "message": "Đã có bản cập nhật VieTalk 2.0 (build 2596): giảm hao pin/RAM cho nhận dạng biểu tượng AI (cooldown OpenRouter 401 và :ondeviceai LOW_MEMORY, rút gọn câu trả lời model cục bộ), sửa chạm 3 ngón mở thẳng bàn phím ảo trong 1 lần chạm, thêm từ điển đánh vần A–Z chỉnh sửa & sao lưu được trong Bàn phím trên màn hình, mở rộng macro Phát / Tạm dừng TikTok / Facebook (cả Video thường & Reels), và hỗ trợ tạm dừng/phát TikTok & Facebook bằng nút tai nghe Bluetooth.",
+  "url": "https://github.com/thaoduocsachxuantung-spec/vietalk-web/releases/download/v2.0-b2596/VieTalk.apk"
 }
