@@ -197,6 +197,18 @@
           Hướng dẫn cài đặt
         </button>
       </p>
+      <p class="action-row" style="margin-top:8px;margin-bottom:4px;">
+        <a
+          id="zaloGroupLink"
+          class="btn btn-secondary"
+          href="https://zalo.me/g/4u6gbvchhvqmefnt4o6b"
+          target="_blank"
+          rel="noopener"
+        >Tham gia nhóm Zalo cộng đồng VieTalk</a>
+      </p>
+      <p class="muted" style="margin-top:4px;">
+        Nhóm Zalo hỗ trợ cài đặt, giải đáp thắc mắc và trao đổi kinh nghiệm sử dụng VieTalk (nhấn để mở thẳng trong ứng dụng Zalo).
+      </p>
 
       <div class="intro-video-wrap">
         <h2 id="introVideoHeading" style="text-align:left;margin-top:8px;">Video giới thiệu VieTalk</h2>
@@ -458,6 +470,17 @@
       var dlEl = document.getElementById("downloadCount");
       var listEl = document.getElementById("releasesList");
       var RELEASES_API = "https://api.github.com/repos/thaoduocsachxuantung-spec/vietalk-web/releases?per_page=10";
+
+      var zaloLink = document.getElementById("zaloGroupLink");
+      if (zaloLink) {
+        zaloLink.addEventListener("click", function (ev) {
+          if (/Android/i.test(navigator.userAgent || "")) {
+            ev.preventDefault();
+            window.location.href =
+              "intent://zalo.me/g/4u6gbvchhvqmefnt4o6b#Intent;scheme=https;package=com.zing.zalo;S.browser_fallback_url=https%3A%2F%2Fzalo.me%2Fg%2F4u6gbvchhvqmefnt4o6b;end";
+          }
+        });
+      }
 
       var WEB_EVENT_URL = "https://vietalk-stats-lnae7faaba-el.a.run.app/api/web-event";
 
